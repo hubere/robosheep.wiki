@@ -9,4 +9,7 @@ Browse the ip-address.
 
 Troubleshooting:
 If esp8266 does not answer to its ip-address, connect it via USB, restart it and watch serial monitor.
+Open Adruino-IDE, select _Tools -> NodeMCU 1.0 (ESP-12E Module)_
+select _Tools -> serial monitor _with 115200 baud
+
 
