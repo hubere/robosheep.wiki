@@ -12,4 +12,12 @@ If esp8266 does not answer to its ip-address, connect it via USB, restart it and
 Open Adruino-IDE, select _Tools -> NodeMCU 1.0 (ESP-12E Module)_  
 Open serial monitor, select _Tools -> serial monitor_ with 115200 baud  
 
+Setup development environment:
+- install Arduino
+- Add Board esp8266 (see [here](http://www.arduinesp.com/getting-started))
+- In Ubuntu, use /dev/ttyUSB0 (see 'dmsg')
+- If `Error opening serial port '/dev/ttyUSB0'`; do a `sudo chown edi /dev/ttyUSB0`
+
+
+
 
